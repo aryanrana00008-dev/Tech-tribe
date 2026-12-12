@@ -11,7 +11,7 @@ from unittest.mock import AsyncMock
 
 import pytest
 
-from hindsight_api.engine.cross_encoder import EvidencePick
+from hindsight_api.engine.decision_model import EvidencePick
 from hindsight_api.engine.reflect.agent import ReflectNoAnswerError, run_reflect_agent
 from hindsight_api.engine.reflect.models import SettledAbstainAnswer
 from hindsight_api.engine.response_models import LLMCallResult, LLMToolCall, LLMToolCallResult, TokenUsage
